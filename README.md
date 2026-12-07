@@ -24,7 +24,7 @@ Hoje desenvolvo sites e automações para clientes pela LivON e sigo estudando t
 | Projeto | Destaques | Stack |
 | --- | --- | --- |
 | [Meu portfólio](https://github.com/Lucasnunnes74/portfolio-react) · [no ar](https://lucas-santos-da-silva.com) | Site pessoal com SEO técnico (canonical e Open Graph) | React, TypeScript, Vite |
-| [Portfólio Hellen Almeida](https://github.com/Lucasnunnes74/portfolio-hellen) | Acessibilidade (teclado, contraste AA, auditoria com axe), dados estruturados e conteúdo em arquivos tipados | React 19, TypeScript, CSS Modules |
+| [Portfólio Hellen Almeida](https://github.com/Lucasnunnes74/portfolio-hellen) · [no ar](https://hellen-cristina.livonsolutions.com) | Acessibilidade (teclado, contraste AA, auditoria com axe), dados estruturados e conteúdo em arquivos tipados | React 19, TypeScript, CSS Modules |
 | [Marketplace de NFTs](https://github.com/Lucasnunnes74/nft-marketplace) · [demo](https://nft-marketplace-kappa-six.vercel.app) | Desafio front-end: filtros na URL, tempo real com Socket.IO, API simulada com MSW e testes E2E | React, TanStack, Playwright |
 | [RJ Performance](https://github.com/Lucasnunnes74/rj-performance) · [no ar](https://rj-performance.livonsolutions.com) | Site de personal trainer com formulário que monta a mensagem para o WhatsApp | React, TypeScript, Vite |
 | [Portfólio Kaique Morais](https://github.com/Lucasnunnes74/portfolio-kaique-leila) | Formulário integrado a webhook do n8n, com honeypot anti-spam | React, TypeScript, Tailwind CSS |

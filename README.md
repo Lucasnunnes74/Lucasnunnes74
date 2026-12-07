@@ -1,16 +1,34 @@
-## Hi there 👋
+# Olá, eu sou o Lucas 👋
 
-<!--
-**Lucasnunnes74/Lucasnunnes74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Front-end Pleno** · React · Next.js · TypeScript
 
-Here are some ideas to get you started:
+Mais de 5 anos em desenvolvimento web, com foco em **performance** e **SEO técnico**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ Levei sites de clientes de menos de 60 para **mais de 90 no PageSpeed** (e até 99), otimizando Core Web Vitals.
+- 🔎 Construí sites em React e Next.js com SSR/SSG e SEO on-page, feitos para gerar tráfego orgânico.
+- 🚀 Entrego de ponta a ponta: do layout ao deploy, com Docker, VPS, Coolify e Cloudflare.
+- 🤝 Evoluí de júnior a referência técnica do time, com mentoria de devs e reuniões técnicas com clientes.
+
+Hoje desenvolvo sites e automações para clientes pela LivON e sigo estudando testes e Next.js.
+
+## 🛠️ Stack
+
+| Área | Tecnologias |
+| --- | --- |
+| Front-end | React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML/CSS, Vite |
+| Back-end e infra | Node.js, PHP, MySQL, Docker, Coolify, Cloudflare |
+| CMS e automação | WordPress, WooCommerce, n8n |
+
+## 📌 Projetos em destaque
+
+| Projeto | Destaques | Stack |
+| --- | --- | --- |
+| [Meu portfólio](https://github.com/Lucasnunnes74/portfolio-react) · [no ar](https://lucas-santos-da-silva.com) | Site pessoal com SEO técnico (canonical e Open Graph) | React, TypeScript, Vite |
+| [Portfólio Hellen Almeida](https://github.com/Lucasnunnes74/portfolio-hellen) | Acessibilidade (teclado, contraste AA, auditoria com axe), dados estruturados e conteúdo em arquivos tipados | React 19, TypeScript, CSS Modules |
+| [Marketplace de NFTs](https://github.com/Lucasnunnes74/nft-marketplace) · [demo](https://nft-marketplace-kappa-six.vercel.app) | Desafio front-end: filtros na URL, tempo real com Socket.IO, API simulada com MSW e testes E2E | React, TanStack, Playwright |
+| [RJ Performance](https://github.com/Lucasnunnes74/rj-performance) · [no ar](https://rj-performance.livonsolutions.com) | Site de personal trainer com formulário que monta a mensagem para o WhatsApp | React, TypeScript, Vite |
+| [Portfólio Kaique Morais](https://github.com/Lucasnunnes74/portfolio-kaique-leila) | Formulário integrado a webhook do n8n, com honeypot anti-spam | React, TypeScript, Tailwind CSS |
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/lucas-santos-da-silva/) · [Portfólio](https://lucas-santos-da-silva.com)
